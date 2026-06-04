@@ -1,28 +1,91 @@
-Este proyecto implementa un pipeline básico de Data Engineering (ETL) y un Análisis Exploratorio de Datos (EDA) sobre datos de clientes de Telecom X, con el objetivo de identificar factores asociados a la evasión de clientes (Churn).
+# 📡 TelecomX — Análisis de Churn de Clientes (ETL + EDA)
 
-El trabajo se desarrolla íntegramente en un Jupyter Notebook (.ipynb), utilizando Python y librerías estándar de análisis de datos.
+Pipeline de Data Engineering y Análisis Exploratorio de Datos sobre clientes de una empresa de telecomunicaciones latinoamericana, con el objetivo de identificar los principales factores asociados a la evasión de clientes (**Churn**).
 
-Objetivo Técnico
+---
 
-- Extraer datos desde un archivo JSON (simulando una API)
+## 🎯 Objetivo
 
-- Limpiar y transformar los datos para garantizar consistencia
+Construir un pipeline ETL completo y extraer insights accionables sobre el comportamiento de churn, sentando las bases para futuros modelos predictivos.
 
-- Crear nuevas variables (feature engineering)
+---
 
-- Analizar patrones de churn mediante estadísticas y visualizaciones
+## 🔄 Pipeline
 
-- Generar insights útiles para futuros modelos predictivos
+```
+Datos JSON (API simulada)
+        ↓
+   Extracción (Pandas)
+        ↓
+   Limpieza y Transformación
+        ↓
+   Feature Engineering
+        ↓
+   Análisis Exploratorio (EDA)
+        ↓
+   Visualizaciones e Insights
+```
 
+---
 
-Tecnologías y Librerías
+## 📊 Contenido del análisis
 
-Python 3
+- **Extracción** de datos desde archivo JSON simulando respuesta de API
+- **Limpieza** de datos: valores nulos, tipos de datos, inconsistencias
+- **Transformación** y creación de nuevas variables (feature engineering)
+- **EDA** con estadísticas descriptivas y análisis de distribuciones
+- **Visualizaciones** para identificar patrones de churn por segmento
+- **Insights** orientados a estrategias de retención
 
-Pandas → manipulación y limpieza de datos
+---
 
-NumPy → operaciones numéricas
+## 🛠️ Stack tecnológico
 
-Matplotlib → visualización de datos
+| Herramienta | Uso |
+|-------------|-----|
+| Python 3 | Lenguaje principal |
+| Pandas | Manipulación y limpieza de datos |
+| NumPy | Operaciones numéricas |
+| Matplotlib | Visualización de datos |
+| Jupyter Notebook | Desarrollo y documentación interactiva |
 
-Jupyter Notebook → desarrollo y documentación interactiva
+---
+
+## 📁 Estructura del repositorio
+
+```
+TelecomXJCT/
+├── TelecomX_LATAM.ipynb       # Notebook principal con el pipeline completo
+├── TelecomX_Data.json         # Dataset fuente (simulación de API)
+└── TelecomX_diccionario.md    # Diccionario de variables del dataset
+```
+
+---
+
+## 🚀 Cómo ejecutar
+
+```bash
+# Clonar el repositorio
+git clone https://github.com/JuanCosco/TelecomXJCT.git
+cd TelecomXJCT
+
+# Instalar dependencias
+pip install pandas numpy matplotlib jupyter
+
+# Abrir el notebook
+jupyter notebook TelecomX_LATAM.ipynb
+```
+
+---
+
+## 👤 Autor
+
+**Juan Armando Cosco Turín**  
+[GitHub](https://github.com/JuanCosco)
+
+## 🔗 Serie del proyecto
+
+| Parte | Descripción | Repo |
+|-------|-------------|------|
+| Parte 1 | ETL + EDA | ← estás aquí |
+| Parte 2 | ML Predictivo | [TelecomX2JCT](https://github.com/JuanCosco/TelecomX2JCT) |
